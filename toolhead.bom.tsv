@@ -1,0 +1,4 @@
+Id	Description	Qty	Unit	Designators	P/N
+1	Cable, 14 x 0.25 mm²	1	m	W1	TOOLHEAD_UMB
+2	Connector, MicroFit 3.0, female, 14 pins	1		X1	TOOLHEAD_J1
+3	Connector, MicroFit 3.0, male, 14 pins	1		X2	FRAME_J1

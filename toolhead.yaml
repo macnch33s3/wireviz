@@ -1,0 +1,28 @@
+options:
+  mini_bom_mode: false
+
+connectors:
+  X1:                     # Toolhead PCB / toolboard
+    type: MicroFit 3.0
+    pincount: 14
+    subtype: female
+    pn: TOOLHEAD_J1
+
+  X2:                     # Electronics bay / breakout
+    type: MicroFit 3.0
+    pincount: 14
+    subtype: male
+    pn: FRAME_J1
+
+cables:
+  W1:
+    wirecount: 14
+    length: 1.0           # m, adjust to your printer
+    gauge: 0.25 mm2
+    color_code: IEC       # or define explicit colors
+    pn: TOOLHEAD_UMB
+
+connections:
+  - - X1: [1-14]          # pins 1–14 on toolhead
+    - W1: [1-14]          # through the umbilical
+    - X2: [1-14]          # to the frame connector
